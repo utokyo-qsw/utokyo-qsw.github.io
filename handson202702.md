@@ -54,7 +54,7 @@ Quapp.cloudでは、さまざまな量子アルゴリズムのサンプルプロ
 
 * 参加申し込み締切: 2027年1月25日(月)
 
-* [参加申込フォーム](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=--J4Pt7rWUSCgI2D3HOPeurcJidMxmpMoTx_N1wh46tUOVBMTlRZNFlMV0wwWE5ZUVRHOENJTks0UC4u)よりお申し込みください。
+* [参加申込フォーム](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=--J4Pt7rWUSCgI2D3HOPeurcJidMxmpMoTx_N1wh46tUMUoxMFdNUElNWTZBVjczNDVWQjRLSEwwTi4u)よりお申し込みください。
 
 ### 講師
 
