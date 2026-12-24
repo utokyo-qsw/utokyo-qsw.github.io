@@ -69,7 +69,7 @@ Rigetti Computingの事業開発担当副社長。Red Hat、Oracle、BEAなど�
 
 ### 講習資料
 
-* 講習資料は後日公開する予定です。
+* [講習資料](https://github.com/utokyo-qsw/joint-seminar/blob/main/202611/README.md)
 
 ### プログラム
 
