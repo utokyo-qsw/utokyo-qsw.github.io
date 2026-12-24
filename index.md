@@ -71,11 +71,12 @@ title: Quantum Software Project
 ### スタッフ
 
 * [藤堂眞治](https://exa.phys.s.u-tokyo.ac.jp/ja/members/wistaria) 教授
-* [大久保毅](https://tsuyoshi-okubo.com) 特任准教授
 * Sayan Mukherjee 特任助教
 * 岩木惇司 特任助教
 * 坂下達哉 特任助教
-* [秋山進一郎](https://akiyama-es.github.io/index.html) 客員共同研究員
+* 桑原孝明 特任研究員
+* [秋山進一郎](https://akiyama-es.github.io/index.html) 客員共同研究員 (本務: 計算科学研究センター・助教)
+* [大久保毅](https://tsuyoshi-okubo.com) 客員共同研究員 (本務: 新潟大学自然科学系数理物質科学系列・准教授)
 
 ### 協賛企業・協力企業
 
