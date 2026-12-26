@@ -42,6 +42,7 @@ jobs:
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 0 # Increment this number if you need to re-download cached gems
       - name: Setup Pages
+        if: github.repository == 'utokyo-qsw/utokyo-qsw.github.io'
         id: pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll
@@ -50,11 +51,13 @@ jobs:
         env:
           JEKYLL_ENV: production
       - name: Upload artifact
+        if: github.repository == 'utokyo-qsw/utokyo-qsw.github.io'
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3
 
   # Deployment job
   deploy:
+    if: github.repository == 'utokyo-qsw/utokyo-qsw.github.io'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
