@@ -4,7 +4,7 @@
 # documentation.
 
 # Sample workflow for building and deploying a Jekyll site to GitHub Pages
-name: Deploy Jekyll site to Pages
+name: Build Jekyll and publish site
 
 on:
   # Runs on pushes targeting the default branch
@@ -67,3 +67,25 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  publish:
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.repository == 'utokyo-qsw/utokyo-qsw.github.io-dev' &&
+      github.ref == 'refs/heads/main'
+    needs: build
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Push the tested commit to the public repository
+        env:
+          PUBLIC_REPO_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN }}
+        run: |
+          : "${PUBLIC_REPO_TOKEN:?Set PUBLIC_REPO_TOKEN in Actions secrets}"
+          git -c 'credential.helper=!f() { echo username=x-access-token; echo "password=$PUBLIC_REPO_TOKEN"; }; f' \
+            push https://github.com/utokyo-qsw/utokyo-qsw.github.io.git HEAD:refs/heads/main
